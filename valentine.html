@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine Asma ❤️</title>
+
+<style>
+body {
+margin: 0;
+padding: 0;
+font-family: 'Arial', sans-serif;
+background: linear-gradient(135deg, #ff4e8d, #ff99ac);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+overflow: hidden;
+text-align: center;
+color: white;
+}
+
+.container {
+background: rgba(255, 255, 255, 0.15);
+padding: 40px;
+border-radius: 20px;
+backdrop-filter: blur(10px);
+box-shadow: 0 0 30px rgba(0,0,0,0.3);
+animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+font-size: 3em;
+margin-bottom: 10px;
+}
+
+.name {
+font-size: 2.8em;
+font-weight: bold;
+color: white;
+text-shadow: 0 0 10px white, 0 0 20px #ff4e8d, 0 0 40px #ff99ac;
+border-right: 3px solid white;
+white-space: nowrap;
+overflow: hidden;
+width: 0;
+animation: typing 3s steps(12) forwards, blink 0.8s infinite;
+margin: 0 auto 20px auto;
+}
+
+p {
+font-size: 1.4em;
+}
+
+button {
+margin-top: 20px;
+padding: 12px 25px;
+font-size: 1.2em;
+border: none;
+border-radius: 30px;
+cursor: pointer;
+background-color: white;
+color: #ff4e8d;
+transition: 0.3s;
+}
+
+button:hover {
+background-color: #ff4e8d;
+color: white;
+}
+
+@keyframes fadeIn {
+from {opacity: 0; transform: scale(0.8);}
+to {opacity: 1; transform: scale(1);}
+}
+
+@keyframes typing {
+from { width: 0 }
+to { width: 260px }
+}
+
+@keyframes blink {
+50% { border-color: transparent }
+}
+
+.heart {
+position: absolute;
+color: white;
+animation: float 6s linear infinite;
+}
+
+@keyframes float {
+from {transform: translateY(100vh);}
+to {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Happy Valentine’s Day ❤️</h1>
+<div class="name">Asma 💕</div>
+<p>To the love of my life 💖</p>
+<p>You make every moment magical ✨</p>
+<p>I’m so lucky to have you ❤️</p>
+<button onclick="showMessage()">Click Me 💌</button>
+</div>
+
+<script>
+function showMessage() {
+alert("Asma ❤️ On this Valentine’s Day, I just want you to know that you are my heart, my happiness, and my forever. I love you endlessly 💕");
+}
+
+function createHeart() {
+const heart = document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML = "❤️";
+heart.style.left = Math.random() * 100 + "vw";
+heart.style.fontSize = Math.random() * 20 + 20 + "px";
+document.body.appendChild(heart);
+
+setTimeout(() => {
+heart.remove();
+}, 6000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
